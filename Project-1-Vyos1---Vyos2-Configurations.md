@@ -1,7 +1,7 @@
 Vyos1:
 `set high-availability vrrp group langroup0 address 10.0.5.1/24
 
-set high-availability vrrp group langroup0 interface 'eth1'
+`set high-availability vrrp group langroup0 interface 'eth1'`
 
 set high-availability vrrp group langroup0 priority '200'
 
