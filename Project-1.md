@@ -144,6 +144,8 @@ https://www.untrustedconnection.com/2013/06/dual-factor-ssh-google-authenticator
 ![image](https://github.com/user-attachments/assets/0d9c8656-b964-4c5d-931f-870d1fbd9460)
 ![image](https://github.com/user-attachments/assets/7bce0160-54c9-4ac5-972b-6b0fa1711fb0)
 
+yum install google-authenticator
+
 Add this to the /etc/pam.d/sshd file:
 `auth   required        pam_google_authenticator.so nullok secret=/home/${USER}/.ssh/.google_authenticator`
 
