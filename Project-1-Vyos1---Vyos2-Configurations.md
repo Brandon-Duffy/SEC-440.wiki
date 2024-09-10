@@ -1,13 +1,22 @@
 Vyos1:
 `set high-availability vrrp group langroup0 address 10.0.5.1/24
+
 set high-availability vrrp group langroup0 interface 'eth1'
+
 set high-availability vrrp group langroup0 priority '200'
+
 set high-availability vrrp group langroup0 vrid '10'
+
 set high-availability vrrp group optgroup0 address 10.0.6.1/24
+
 set high-availability vrrp group optgroup0 interface 'eth2'
+
 set high-availability vrrp group optgroup0 priority '200'
+
 set high-availability vrrp group optgroup0 vrid '20'
+
 set high-availability vrrp group wangroup3 address 10.0.17.103/24
+
 set high-availability vrrp group wangroup3 interface 'eth0'
 set high-availability vrrp group wangroup3 priority '200'
 set high-availability vrrp group wangroup3 vrid '153'
