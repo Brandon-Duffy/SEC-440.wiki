@@ -9,30 +9,32 @@ set system host-name vyos01-brandon```
 
 Vyos01 Interfaces:
 
-// set interfaces ethernet eth0 address 10.0.17.13/24
-// set interfaces ethernet eth0 description WAN
-// set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set interfaces ethernet eth0 address 10.0.17.13/24
+set interfaces ethernet eth0 description WAN
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 
 Create Ranges for other networks OPT, LAN, DMZ:
 
-LAN // set interfaces ethernet eth1 address 10.0.5.2/24
-    // set interfaces ethernet eth1 description LAN
+LAN
+set interfaces ethernet eth1 address 10.0.5.2/24
+set interfaces ethernet eth1 description LAN
     
-OPT // set interfaces ethernet eth2 address 10.0.6.2/24
-    // set interfaces ethernet eth2 description OPT
+OPT 
+set interfaces ethernet eth2 address 10.0.6.2/24
+set interfaces ethernet eth2 description OPT
     
     
 Vyos02 Interfaces:
 
-// set interfaces ethernet eth1 address 10.0.5.2/24
-// set interfaces ethernet eth1 description LAN
-// set interfaces ethernet eth0 description WAN
-// set interfaces ethernet eth2 description OPT
+set interfaces ethernet eth1 address 10.0.5.2/24
+set interfaces ethernet eth1 description LAN
+set interfaces ethernet eth0 description WAN
+set interfaces ethernet eth2 description OPT
 
-// set interfaces ethernet eth0 address 10.0.17.43 (xubuntu-wan)
-// set interfaces ethernet eth2 address 10.0.6.2 (OPT)
-// set protocols static route 0.0.0.0/24 next-hop 10.0.17.2
-// set system name-server 10.0.17.2
+set interfaces ethernet eth0 address 10.0.17.43 (xubuntu-wan)
+set interfaces ethernet eth2 address 10.0.6.2 (OPT)
+set protocols static route 0.0.0.0/24 next-hop 10.0.17.2
+set system name-server 10.0.17.2
 
 
 Xubuntu-WAN Configuration:
@@ -40,10 +42,10 @@ Xubuntu-WAN Configuration:
 
 Log in and change hostname, add user, and make new user a sudo user:
 
-// sudo hostnamectl set-hostname xubuntu-wan-brandon
+sudo hostnamectl set-hostname xubuntu-wan-brandon
 
-// sudo adduser brandon
-// sudo usermod -aG sudo brandon
+sudo adduser brandon
+sudo usermod -aG sudo brandon
 
 * Xubuntu-WAN Network Configurations:
 
