@@ -139,3 +139,13 @@ set high-availability vrrp group 'wangroup3' address 10.0.17.103
 
 2FA done following this site:
 https://www.untrustedconnection.com/2013/06/dual-factor-ssh-google-authenticator.html
+![image](https://github.com/user-attachments/assets/0d9c8656-b964-4c5d-931f-870d1fbd9460)
+![image](https://github.com/user-attachments/assets/7bce0160-54c9-4ac5-972b-6b0fa1711fb0)
+
+Add this to the /etc/pam.d/sshd file:
+`auth   required        pam_google_authenticator.so nullok secret=/home/${USER}/.ssh/.google_authenticator`
+
+Then move the `.google_authenticator` to the .ssh folder for the user, do it as the user. 
+```bash
+# mkdir /home/${USER}/.ssh 
+# mv /home/${USER}/.google_authenticator /home/${USER}/.ssh/.google_authenticator```
