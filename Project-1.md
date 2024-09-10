@@ -1,3 +1,6 @@
+Note: I have this on GitBook, will have to go through and clean this up this weekend as I'm unable to add you to GitBook as I need to pay for it. 
+
+
 Vyos 1 Configuration:
 Vyos Password Change:
 // set system login user [username] authentication plaintext-password [new-password]
