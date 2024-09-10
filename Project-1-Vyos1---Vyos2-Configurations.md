@@ -1,7 +1,8 @@
 Vyos1:
 
-`set high-availability vrrp group langroup0 address 10.0.5.1/24`
-set high-availability vrrp group langroup0 interface 'eth1'`
+```set high-availability vrrp group langroup0 address 10.0.5.1/24`
+
+set high-availability vrrp group langroup0 interface 'eth1'
 
 set high-availability vrrp group langroup0 priority '200'
 
@@ -87,5 +88,4 @@ set service ssh listen-address '0.0.0.0'
 
 set system host-name 'vyos01-brandon'
 
-set system name-server '10.0.17.2' 
-`
+set system name-server '10.0.17.2' ```
