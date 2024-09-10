@@ -3,9 +3,9 @@ Note: I have this on GitBook, will have to go through and clean this up this wee
 
 Vyos 1 Configuration:
 Vyos Password Change:
-// set system login user [username] authentication plaintext-password [new-password]
-
-// set system host-name vyos01-brandon
+```bash
+set system login user [username] authentication plaintext-password [new-password]
+set system host-name vyos01-brandon```
 
 Vyos01 Interfaces:
 
