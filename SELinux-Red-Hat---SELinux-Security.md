@@ -41,6 +41,7 @@ For Apache to show the contents in the new directory, it has to share files and 
 chmod 711 ~
 
 To access the site through a browser, use http://servera/~student/index.html
+
 ![image](https://github.com/user-attachments/assets/ab64047c-eb4b-413d-a62c-26f609e10923)
 
 Change the highlighted part of the image to enabled:
