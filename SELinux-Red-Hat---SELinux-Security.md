@@ -81,3 +81,13 @@ Similar to previous exercise, the fix is to apply the 'httpd_sys_context_t' cont
 Now I can access the site:
 
 ![image](https://github.com/user-attachments/assets/0cf1666b-f81d-432e-bba5-70115f27e39e)
+
+
+Lab: Manage SELinux Security
+
+Log into serverb as 'student', then try to connect to serverb/lab.html
+
+Research and identify the SELinux issue that prevents the Apache service from serving web content.
+
+- 
+
