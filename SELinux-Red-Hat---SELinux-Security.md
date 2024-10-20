@@ -1,6 +1,6 @@
 *Guided Exercise #1*
 
-Setting SELinux to permissive:
+# Setting SELinux to permissive:
 
 getenforce - verifies current mode on the servera machine. It will say either Permissive or Enforcing.
 
@@ -10,7 +10,7 @@ To change, edit file in /etc/selinux/config with nano or vim. Change SELINUX fro
 
 Exercise #2
 
-Control SELinux File Contexts.
+# Control SELinux File Contexts.
 
 Here we are changing the apache HTTP server to publish web content from a non-standard document root.
 
@@ -26,7 +26,7 @@ We can now access the site.
 
 Guided Exercise #3
 
-Adjust SLinux Policy with Booleans
+# Adjust SLinux Policy with Booleans
 
 Configure Apache to publish web content from users' home directories. 
 ![image](https://github.com/user-attachments/assets/af46ef9a-6e06-4332-98b8-e683022dfeb9)
@@ -52,7 +52,7 @@ setsebool -P httpd_enable_homedirs on
 
 Guided Exercise #4
 
-Investigate and Resolve SELinux Issues
+# Investigate and Resolve SELinux Issues
 
 
 Reading log files after forbidden attempt to access a web page.
@@ -83,7 +83,7 @@ Now I can access the site:
 ![image](https://github.com/user-attachments/assets/0cf1666b-f81d-432e-bba5-70115f27e39e)
 
 
-Lab: Manage SELinux Security
+# Lab: Manage SELinux Security
 
 Log into serverb as 'student', then try to connect to serverb/lab.html
 
