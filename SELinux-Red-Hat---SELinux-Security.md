@@ -90,5 +90,20 @@ Log into serverb as 'student', then try to connect to serverb/lab.html
 
 Research and identify the SELinux issue that prevents the Apache service from serving web content.
 
-- 
+- less /var/log/messages -> /sealert -> copy paste recommended command:
+
+![image](https://github.com/user-attachments/assets/ad747736-b1a2-49cc-abe0-3a9117a24133)
+
+![image](https://github.com/user-attachments/assets/faff1abf-f760-4a9a-a551-bc7450c8bc62)
+
+Use the ls -ldZ command on the two directories found in the images above:
+
+![image](https://github.com/user-attachments/assets/0c230ca0-c727-420b-9e8c-19658d6928a7)
+
+Similar to exercise fix, do the same thing against the lab-content directory:
+
+![image](https://github.com/user-attachments/assets/eec1a278-e16f-4d4b-9786-433e37e47314)
+
+![image](https://github.com/user-attachments/assets/35d09eab-0db5-4e2f-a1ed-0669b3cbdb5d)
+
 
